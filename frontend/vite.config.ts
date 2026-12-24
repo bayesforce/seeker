@@ -4,10 +4,13 @@ import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  plugins: [sveltekit({
-    adapter: adapter({ strict: true }),
-    preprocess: vitePreprocess()
-  })],
+  worker: { format: 'es' },
+  plugins: [
+    sveltekit({
+      adapter: adapter({ strict: true }),
+      preprocess: vitePreprocess()
+    })
+  ],
   server: { strictPort: true },
   preview: { strictPort: true }
 });

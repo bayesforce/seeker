@@ -1,0 +1,1040 @@
+[
+  {
+    "id": "S001",
+    "capability": "Try the platform before committing",
+    "supported": true,
+    "scope": "Guided trial with sample domains and a customer-approved metric; validate usefulness before widening access."
+  },
+  {
+    "id": "S002",
+    "capability": "Have someone help with implementation",
+    "supported": true,
+    "scope": "Bounded, paid, assisted setup; measure mapping effort and reuse across customers."
+  },
+  {
+    "id": "S003",
+    "capability": "Choose a working surface",
+    "supported": true,
+    "scope": "Responsive browser app; notifications return to the authorized question, report, or investigation."
+  },
+  {
+    "id": "S004",
+    "capability": "Find the main work areas",
+    "supported": true,
+    "scope": "Questions, Investigations, Monitors, Reports, Knowledge/Definitions, Workspaces, and Settings; domain names are configurable."
+  },
+  {
+    "id": "S005",
+    "capability": "Find saved work quickly",
+    "supported": true,
+    "scope": "Search and recent questions, metrics, reports, investigations, and knowledge across authorized spaces."
+  },
+  {
+    "id": "S006",
+    "capability": "Organize reports in folders",
+    "supported": true,
+    "scope": "Collections by team, client, domain, or purpose, with inherited permissions."
+  },
+  {
+    "id": "S007",
+    "capability": "Use a dedicated desktop application",
+    "supported": false,
+    "scope": "Browser first; defer a separate desktop release and support surface."
+  },
+  {
+    "id": "S008",
+    "capability": "Use analytics on a phone",
+    "supported": true,
+    "scope": "Mobile reading, acknowledgment, and drill-through; desktop-oriented authoring and SQL review."
+  },
+  {
+    "id": "S009",
+    "capability": "Connect an existing SQL database or warehouse",
+    "supported": true,
+    "scope": "Qualify the first read-only adapter from customer needs; build additional customer-required connections through customization rather than requiring repeated demand first."
+  },
+  {
+    "id": "S010",
+    "capability": "Bring SaaS data into analytics",
+    "supported": false,
+    "scope": "Query already-replicated SaaS analytical data; document ingestion under K001 does not provide a general SaaS replication service."
+  },
+  {
+    "id": "S011",
+    "capability": "Use a managed analytical warehouse",
+    "supported": false,
+    "scope": "Customer owns the analytical warehouse; Seeker stores metadata, scoped knowledge, and evidence."
+  },
+  {
+    "id": "S012",
+    "capability": "Send synchronized data to my own warehouse",
+    "supported": false,
+    "scope": "Existing pipelines own replication and destinations; Seeker does not operate them."
+  },
+  {
+    "id": "S013",
+    "capability": "Inspect schemas, columns, and tables",
+    "supported": true,
+    "scope": "Authorized schemas with configurable entities, grain, relationships, freshness, and ownership."
+  },
+  {
+    "id": "S014",
+    "capability": "Configure transport and network access",
+    "supported": true,
+    "scope": "Encrypted, least-privilege connections to approved reachable sources; no initial SSH-tunnel manager."
+  },
+  {
+    "id": "S015",
+    "capability": "Choose source sync frequency",
+    "supported": false,
+    "scope": "Show freshness and expected cadence; upstream owners control ingestion frequency."
+  },
+  {
+    "id": "S016",
+    "capability": "Pause, resume, or manually sync an ingestion connector",
+    "supported": false,
+    "scope": "Route source-health blockers to owners; do not operate third-party connector controls."
+  },
+  {
+    "id": "S017",
+    "capability": "Select which source tables and columns sync",
+    "supported": false,
+    "scope": "Configure analytical access, not upstream table/column replication selection."
+  },
+  {
+    "id": "S018",
+    "capability": "Handle historical and connected-account Stripe data",
+    "supported": false,
+    "scope": "No native Stripe connector; approved upstream billing tables remain queryable."
+  },
+  {
+    "id": "S019",
+    "capability": "Mask sensitive connector columns",
+    "supported": false,
+    "scope": "Require source masking or exclude sensitive fields; no ingestion-time hashing service."
+  },
+  {
+    "id": "S020",
+    "capability": "Use CSV or spreadsheet files as reusable sources",
+    "supported": true,
+    "scope": "Reviewed CSV reference/sample imports; live monitors remain warehouse-backed. No spreadsheet formula engine."
+  },
+  {
+    "id": "S021",
+    "capability": "Attach a file just for one question",
+    "supported": false,
+    "scope": "Persistent business-document import is supported under K001; arbitrary ephemeral question attachments, images, and file analysis remain deferred."
+  },
+  {
+    "id": "S022",
+    "capability": "Connect multiple systems to one business question",
+    "supported": true,
+    "scope": "Analyze approved cross-system models within one qualified warehouse; no arbitrary live federation."
+  },
+  {
+    "id": "S023",
+    "capability": "Review every named integration",
+    "supported": false,
+    "scope": "List actual Seeker adapters and limits; do not imply support for every competitor listing."
+  },
+  {
+    "id": "S024",
+    "capability": "Ask a business question in natural language",
+    "supported": true,
+    "scope": "Ask across configured domains and approved metrics; clarify material ambiguity before execution."
+  },
+  {
+    "id": "S025",
+    "capability": "Continue the analysis through follow-ups",
+    "supported": true,
+    "scope": "Retain definitions, populations, periods, evidence, and viewer-specific permissions through follow-ups."
+  },
+  {
+    "id": "S026",
+    "capability": "Understand where a number came from",
+    "supported": true,
+    "scope": "Link quantitative claims to calculations, parameters, freshness, and verification results; expose unknowns."
+  },
+  {
+    "id": "S027",
+    "capability": "Get a written explanation with a chart",
+    "supported": true,
+    "scope": "Explain verified results with charts, assumptions, and limitations."
+  },
+  {
+    "id": "S028",
+    "capability": "Speak instead of typing",
+    "supported": false,
+    "scope": "Defer voice recording/transcription until repeated demand justifies another input surface."
+  },
+  {
+    "id": "S029",
+    "capability": "Stop an analysis while it is running",
+    "supported": true,
+    "scope": "Cancel agent work and cancellable database jobs; mark incomplete runs clearly."
+  },
+  {
+    "id": "S030",
+    "capability": "Rate answer quality",
+    "supported": true,
+    "scope": "Capture feedback and correction proposals; a rating alone establishes no fact. Retained shared changes require review and evaluation."
+  },
+  {
+    "id": "S031",
+    "capability": "Keep and reuse a useful answer",
+    "supported": true,
+    "scope": "Save answers, reports, evidence, and reviewed templates with owners and versions."
+  },
+  {
+    "id": "S032",
+    "capability": "Share a conversation for others to read or continue",
+    "supported": true,
+    "scope": "Shared analytical threads recheck each participant's source and workspace permissions."
+  },
+  {
+    "id": "S033",
+    "capability": "Ask the AI to fix or explain SQL",
+    "supported": true,
+    "scope": "Explain/fix read-only SQL drafts; validate and review reusable logic before publication."
+  },
+  {
+    "id": "S034",
+    "capability": "Create a repeatable investigation method",
+    "supported": true,
+    "scope": "Configure versioned investigation steps, approved queries, evidence checks, and output structure."
+  },
+  {
+    "id": "S035",
+    "capability": "Provide personal, team, or company terminology",
+    "supported": true,
+    "scope": "Editable scoped memory and terminology with applicability dates; personal preferences cannot override canonical definitions or permissions."
+  },
+  {
+    "id": "S036",
+    "capability": "Review suggested changes to shared AI guidance",
+    "supported": true,
+    "scope": "Conversation/document-derived proposals enter a review queue with provenance, diff, scope, effective dates, and relevant regression checks."
+  },
+  {
+    "id": "S037",
+    "capability": "Change database records with explicit approval",
+    "supported": false,
+    "scope": "Read-only analysis; remediation occurs in the owning operational application."
+  },
+  {
+    "id": "S038",
+    "capability": "Choose a particular AI model as an end user",
+    "supported": false,
+    "scope": "Administrators choose model/provider policy; no business-user model marketplace."
+  },
+  {
+    "id": "S039",
+    "capability": "Write raw SQL",
+    "supported": true,
+    "scope": "Analyst SQL against permissioned views, with validated operations, budgets, runtime limits, and audit."
+  },
+  {
+    "id": "S040",
+    "capability": "Get highlighting and completion",
+    "supported": true,
+    "scope": "Syntax highlighting and authorized-schema completion through an established editor."
+  },
+  {
+    "id": "S041",
+    "capability": "Browse schema beside code",
+    "supported": true,
+    "scope": "Show permitted schema, descriptions, units, grain, and relationships beside SQL."
+  },
+  {
+    "id": "S042",
+    "capability": "Preview results and inspect execution",
+    "supported": true,
+    "scope": "Preview results, status, row counts, freshness, and available cost estimates."
+  },
+  {
+    "id": "S043",
+    "capability": "Format and rerun a query",
+    "supported": true,
+    "scope": "Format/rerun under the same controls; preserve query and run versions."
+  },
+  {
+    "id": "S044",
+    "capability": "Reuse variable-driven SQL",
+    "supported": true,
+    "scope": "Typed parameters for periods, entities, segments, and dimensions across configured domains."
+  },
+  {
+    "id": "S045",
+    "capability": "Inspect prior SQL versions",
+    "supported": true,
+    "scope": "Keep SQL history tied to metric definitions, run parameters, and evidence."
+  },
+  {
+    "id": "S046",
+    "capability": "Share reusable SQL snippets",
+    "supported": true,
+    "scope": "Reviewed reusable SQL snippets/templates; no arbitrary executable plugin system."
+  },
+  {
+    "id": "S047",
+    "capability": "Browse source records directly",
+    "supported": true,
+    "scope": "Limited, paginated, permissioned record browsing; aggregate-first defaults."
+  },
+  {
+    "id": "S048",
+    "capability": "Join separate database-query results",
+    "supported": false,
+    "scope": "Require joins in approved source models; no independent-result federation engine."
+  },
+  {
+    "id": "S049",
+    "capability": "Export or drill into a multi-source chart",
+    "supported": false,
+    "scope": "Same-warehouse joins support normal drill/export; no separate cross-source chart subsystem."
+  },
+  {
+    "id": "S050",
+    "capability": "Use Python or R notebooks inside the product",
+    "supported": false,
+    "scope": "No customer Python/R notebook or arbitrary code-execution product."
+  },
+  {
+    "id": "S051",
+    "capability": "Centralize business definitions",
+    "supported": true,
+    "scope": "Configurable versioned formulas, populations, grain, units, currency, calendars, owners, and effective dates."
+  },
+  {
+    "id": "S052",
+    "capability": "Create a model from a prompt",
+    "supported": true,
+    "scope": "AI drafts a domain model/query from a prompt; analyst validates relationships, definitions, and tests before publishing."
+  },
+  {
+    "id": "S053",
+    "capability": "Edit a model's SQL and metadata",
+    "supported": true,
+    "scope": "Edit model SQL/metadata with dependency checks and explicit publication."
+  },
+  {
+    "id": "S054",
+    "capability": "Create reusable measures",
+    "supported": true,
+    "scope": "Deterministic reusable measures across domains; free-text instructions are not calculation authority."
+  },
+  {
+    "id": "S055",
+    "capability": "Create reusable customer segments",
+    "supported": true,
+    "scope": "Reusable entity segments, cohorts, eligibility rules, and minimum-support requirements; not limited to customer entities."
+  },
+  {
+    "id": "S056",
+    "capability": "Approve a trusted model",
+    "supported": true,
+    "scope": "Owner verification; material changes trigger rechecks before reuse as trusted content."
+  },
+  {
+    "id": "S057",
+    "capability": "Review and restore model history",
+    "supported": true,
+    "scope": "Preserve effective-time and recorded-time history; restoring creates a reviewed revision and revalidates dependencies rather than overwriting prior runs."
+  },
+  {
+    "id": "S058",
+    "capability": "Trace downstream dependencies",
+    "supported": true,
+    "scope": "Trace Seeker metrics, reports, monitors, and playbooks; not complete external-system lineage."
+  },
+  {
+    "id": "S059",
+    "capability": "Materialize expensive model SQL",
+    "supported": false,
+    "scope": "Customer pipelines own persisted tables; use bounded result caching instead."
+  },
+  {
+    "id": "S060",
+    "capability": "Use existing dbt metadata or models",
+    "supported": true,
+    "scope": "Use dbt-created tables and reviewed metadata; no automatic MetricFlow API compatibility or job orchestration."
+  },
+  {
+    "id": "S061",
+    "capability": "Add human-readable table and column context",
+    "supported": true,
+    "scope": "Maintain units, descriptions, grain, ownership, and caveats for approved data."
+  },
+  {
+    "id": "S062",
+    "capability": "Keep lightweight preferences distinct from executable metrics",
+    "supported": true,
+    "scope": "Keep display preferences and reference context separate from executable metrics."
+  },
+  {
+    "id": "S063",
+    "capability": "Manage models through Git branches and pull requests",
+    "supported": false,
+    "scope": "Internal revisions and exportable definitions first; defer Git deployment/PR workflows."
+  },
+  {
+    "id": "S064",
+    "capability": "Set metric caching behavior",
+    "supported": true,
+    "scope": "Cache by tenant, permissions, definition version, and parameters; show freshness explicitly."
+  },
+  {
+    "id": "S065",
+    "capability": "Build a single model spanning independent sources",
+    "supported": false,
+    "scope": "Model systems upstream within the qualified source; no arbitrary cross-warehouse semantic model."
+  },
+  {
+    "id": "S066",
+    "capability": "Generate a whole dashboard from a request",
+    "supported": true,
+    "scope": "AI drafts dashboards from approved metrics/dimensions and supported layouts; review and edit before publishing."
+  },
+  {
+    "id": "S067",
+    "capability": "Start from useful suggestions/templates",
+    "supported": true,
+    "scope": "Reusable domain packs for delivery, growth, adoption, learning, or commerce; install only relevant verified examples."
+  },
+  {
+    "id": "S068",
+    "capability": "Add or change one chart with AI",
+    "supported": true,
+    "scope": "Draft/edit charts from validated results; changed measures or populations trigger checks."
+  },
+  {
+    "id": "S069",
+    "capability": "Lay out widgets manually",
+    "supported": true,
+    "scope": "Arrange charts, tables, text, and evidence in a configurable report grid."
+  },
+  {
+    "id": "S070",
+    "capability": "Split a report into tabs",
+    "supported": false,
+    "scope": "Reports with sections first; defer a separate multi-tab interaction model."
+  },
+  {
+    "id": "S071",
+    "capability": "Change the canvas width",
+    "supported": false,
+    "scope": "One responsive layout; defer selectable wide/ultrawide canvas modes."
+  },
+  {
+    "id": "S072",
+    "capability": "Add explanatory headers and text",
+    "supported": true,
+    "scope": "Headings, explanations, caveats, reviewer status, and owner notes across report types."
+  },
+  {
+    "id": "S073",
+    "capability": "Add global filters",
+    "supported": true,
+    "scope": "Dashboard filters bind to approved metrics, entity dimensions, and permissions."
+  },
+  {
+    "id": "S074",
+    "capability": "Choose filter values and defaults",
+    "supported": true,
+    "scope": "Visible stored defaults and validated values; every run identifies its population."
+  },
+  {
+    "id": "S075",
+    "capability": "Use one filter across sources",
+    "supported": false,
+    "scope": "Multiple systems in one warehouse are supported; cross-database filter mapping is deferred."
+  },
+  {
+    "id": "S076",
+    "capability": "Drill into underlying records",
+    "supported": true,
+    "scope": "Drill into permitted supporting records; enforce sensitive-field and small-cohort policies."
+  },
+  {
+    "id": "S077",
+    "capability": "Refresh a dashboard",
+    "supported": true,
+    "scope": "Show refresh/run status and data age; preserve prior evidence."
+  },
+  {
+    "id": "S078",
+    "capability": "See other people working",
+    "supported": false,
+    "scope": "Edit ownership and conflict detection first; defer live cursors/multiplayer editing."
+  },
+  {
+    "id": "S079",
+    "capability": "Comment on an analysis",
+    "supported": true,
+    "scope": "Version-linked comments, mentions, review decisions, and ownership."
+  },
+  {
+    "id": "S080",
+    "capability": "Keep a draft before placing it on a dashboard",
+    "supported": true,
+    "scope": "Private drafts become shared only after explicit publication and access checks."
+  },
+  {
+    "id": "S081",
+    "capability": "Duplicate or recover a dashboard",
+    "supported": true,
+    "scope": "Duplicate reports and restore soft-deleted content within documented retention limits."
+  },
+  {
+    "id": "S082",
+    "capability": "Version-control an entire dashboard",
+    "supported": false,
+    "scope": "Keep report/run history; defer whole-dashboard Git/deployment version control."
+  },
+  {
+    "id": "S083",
+    "capability": "Control who can view or edit a report",
+    "supported": true,
+    "scope": "Server-enforced owner/reviewer/viewer rights for internal teams and explicitly invited client users."
+  },
+  {
+    "id": "S084",
+    "capability": "Publish a report without requiring an account",
+    "supported": false,
+    "scope": "Authenticated access only; no anonymous public report publishing."
+  },
+  {
+    "id": "S085",
+    "capability": "Embed a dashboard in a wiki or website",
+    "supported": false,
+    "scope": "Share authorized links; defer iframe/widget embedding."
+  },
+  {
+    "id": "S086",
+    "capability": "Export chart data",
+    "supported": true,
+    "scope": "Permissioned, audited CSV exports include metric/filter/version context and limits."
+  },
+  {
+    "id": "S087",
+    "capability": "Copy a chart or its SQL",
+    "supported": true,
+    "scope": "Copy authorized charts or SQL; preserve attached context where technically possible."
+  },
+  {
+    "id": "S088",
+    "capability": "Export a complete report as PDF",
+    "supported": false,
+    "scope": "Web reports and CSV first; defer native PDF rendering/export."
+  },
+  {
+    "id": "S089",
+    "capability": "Have a report arrive on a schedule",
+    "supported": true,
+    "scope": "Scheduled reports/briefs with data-health checks, scoped audiences, and delivery history."
+  },
+  {
+    "id": "S090",
+    "capability": "Send a CSV rather than a snapshot",
+    "supported": false,
+    "scope": "No raw CSV email attachments initially; use minimal summaries and authorized download links."
+  },
+  {
+    "id": "S091",
+    "capability": "Choose what filters a scheduled report uses",
+    "supported": true,
+    "scope": "Schedules store explicit approved filters and metric versions."
+  },
+  {
+    "id": "S092",
+    "capability": "Pause or edit a scheduled delivery",
+    "supported": true,
+    "scope": "Pause, resume, edit, and test deliveries with an audit trail."
+  },
+  {
+    "id": "S093",
+    "capability": "Receive proactive findings without asking",
+    "supported": true,
+    "scope": "Curated rules/statistical monitors trigger bounded investigations on material changes; no universal discovery guarantee."
+  },
+  {
+    "id": "S094",
+    "capability": "Steer proactive analysis toward important topics",
+    "supported": true,
+    "scope": "Configure domain metrics, slices, cadence, materiality, owners, and budgets."
+  },
+  {
+    "id": "S095",
+    "capability": "Investigate a finding",
+    "supported": true,
+    "scope": "Open findings with evidence and context-preserving analytical follow-ups."
+  },
+  {
+    "id": "S096",
+    "capability": "Schedule an AI-written analysis",
+    "supported": true,
+    "scope": "Schedule reviewed playbooks; narratives cite computed evidence and expose unresolved checks."
+  },
+  {
+    "id": "S097",
+    "capability": "Act when a SQL result changes",
+    "supported": true,
+    "scope": "Approved queries use windows/watermarks, deduplication, and idempotent case handling; no operational writes."
+  },
+  {
+    "id": "S098",
+    "capability": "Define an alert in ordinary language",
+    "supported": true,
+    "scope": "Natural language drafts monitor settings; owners review conditions, recipients, cadence, and recovery rules."
+  },
+  {
+    "id": "S099",
+    "capability": "Use thresholds and multiple conditions",
+    "supported": true,
+    "scope": "Typed conditions, persistence, minimum support, and validated statistical methods for supported metric families."
+  },
+  {
+    "id": "S100",
+    "capability": "Route alerts by severity or escalation",
+    "supported": true,
+    "scope": "Named owners, materiality-based priorities, and overdue acknowledgment escalation; not a general on-call engine."
+  },
+  {
+    "id": "S101",
+    "capability": "Snooze or mute monitoring",
+    "supported": true,
+    "scope": "Time-bounded suppression with reason/expiry and explicit protection for critical checks."
+  },
+  {
+    "id": "S102",
+    "capability": "Deliver to Slack or email",
+    "supported": true,
+    "scope": "Email/Slack notifications use scoped summaries and authenticated links when channel membership cannot be verified."
+  },
+  {
+    "id": "S103",
+    "capability": "Send events to webhooks",
+    "supported": true,
+    "scope": "Signed outbound case webhook with retry/idempotency handling and delivery audit."
+  },
+  {
+    "id": "S104",
+    "capability": "Page an incident-response system",
+    "supported": false,
+    "scope": "No native PagerDuty/Opsgenie adapter; the documented webhook enables customer-managed routing."
+  },
+  {
+    "id": "S105",
+    "capability": "Review runs and acknowledgment history",
+    "supported": true,
+    "scope": "Track runs, suppressions, review, acknowledgment, handoff, and recovery/reopening."
+  },
+  {
+    "id": "S106",
+    "capability": "Understand whose access a background task uses",
+    "supported": true,
+    "scope": "Document scheduled-job identity; recheck access and recipients after permission changes."
+  },
+  {
+    "id": "S107",
+    "capability": "Restrict who can read a proactive finding",
+    "supported": true,
+    "scope": "Findings follow workspace/entity policies; no unrestricted organization-wide feed."
+  },
+  {
+    "id": "S108",
+    "capability": "Ask questions inside Slack",
+    "supported": false,
+    "scope": "Slack delivers links initially; analytical conversations happen in the authenticated web app."
+  },
+  {
+    "id": "S109",
+    "capability": "Continue a Slack conversation on the web",
+    "supported": false,
+    "scope": "Deep links preserve the web case; defer bidirectional Slack/web conversation sync."
+  },
+  {
+    "id": "S110",
+    "capability": "Connect external AI assistants to my analytics",
+    "supported": false,
+    "scope": "Defer public MCP serving until core workflow and scoped tool permissions are proven."
+  },
+  {
+    "id": "S111",
+    "capability": "Let the in-product agent call external tools",
+    "supported": false,
+    "scope": "No arbitrary external MCP tools or agent-triggered operational mutations."
+  },
+  {
+    "id": "S112",
+    "capability": "Build with a public API",
+    "supported": true,
+    "scope": "Scoped API for approved metrics, reports/runs, investigation evidence/status, and handoff; not complete UI/API parity."
+  },
+  {
+    "id": "S113",
+    "capability": "Use official programming SDKs",
+    "supported": false,
+    "scope": "REST/webhook documentation first; defer maintained React/Python/Node SDKs."
+  },
+  {
+    "id": "S114",
+    "capability": "Embed an interactive workspace, not just a report",
+    "supported": false,
+    "scope": "Clients may use authorized Seeker workspaces; embedding Seeker inside their products remains deferred."
+  },
+  {
+    "id": "S115",
+    "capability": "Serve only a customer's own data",
+    "supported": true,
+    "scope": "Separate client sources, definitions, conversations, caches, jobs, exports, and notifications; explicit consultant membership per workspace."
+  },
+  {
+    "id": "S116",
+    "capability": "Customize embedding appearance",
+    "supported": false,
+    "scope": "No initial white-label themes, custom domains, or embed appearance controls."
+  },
+  {
+    "id": "S117",
+    "capability": "Use OAuth for embedded access",
+    "supported": false,
+    "scope": "No embedded OAuth/SSO surface; normal Seeker OIDC sign-in is separate."
+  },
+  {
+    "id": "S118",
+    "capability": "Automate CRM follow-up from an anomaly",
+    "supported": false,
+    "scope": "Assign findings and handoffs; no autonomous CRM campaign creation or record mutation."
+  },
+  {
+    "id": "S119",
+    "capability": "Invite people and assign organization roles",
+    "supported": true,
+    "scope": "Explicit administrative, analytical, review, and viewing roles for named firm/client users."
+  },
+  {
+    "id": "S120",
+    "capability": "Manage teams or groups",
+    "supported": true,
+    "scope": "Configurable team/client/domain groups control access and routing; no HR-system replacement."
+  },
+  {
+    "id": "S121",
+    "capability": "Restrict data-source access",
+    "supported": true,
+    "scope": "Enforce source/table/column access across browsing, AI, raw SQL, caches, and exports."
+  },
+  {
+    "id": "S122",
+    "capability": "Restrict rows per person or tenant",
+    "supported": true,
+    "scope": "Enforce entity/client scope through qualified data-platform policies; block execution if authorization cannot hold."
+  },
+  {
+    "id": "S123",
+    "capability": "Hide irrelevant schema from AI suggestions",
+    "supported": true,
+    "scope": "Context visibility is separate from authorization; schema, documents, memory, and derived knowledge all obey access controls before retrieval."
+  },
+  {
+    "id": "S124",
+    "capability": "Authenticate through SSO",
+    "supported": true,
+    "scope": "One standards-based OIDC path; select initial provider requirements with pilot customers."
+  },
+  {
+    "id": "S125",
+    "capability": "Provision and deprovision through SCIM",
+    "supported": false,
+    "scope": "Invitations/deactivation initially; revisit SCIM when procurement evidence justifies it."
+  },
+  {
+    "id": "S126",
+    "capability": "Audit sign-ins and security changes",
+    "supported": true,
+    "scope": "Audit authentication, role/permission changes, settings, and definition publication."
+  },
+  {
+    "id": "S127",
+    "capability": "Audit AI queries, exports, and actions",
+    "supported": true,
+    "scope": "Audit queries, datasets, exports, model/monitor changes, and tool actions; redact sensitive logs."
+  },
+  {
+    "id": "S128",
+    "capability": "Restrict access by IP",
+    "supported": false,
+    "scope": "No configurable workspace IP-allowlist feature initially."
+  },
+  {
+    "id": "S129",
+    "capability": "Review encryption/compliance claims",
+    "supported": true,
+    "scope": "Document implemented protection, retention, access controls, and subprocessors; no unaudited certification claims."
+  },
+  {
+    "id": "S130",
+    "capability": "Keep AI actions subject to approval",
+    "supported": true,
+    "scope": "Review shared model, monitor, playbook, and audience changes; ordinary reads obey policy without repeated consent dialogs."
+  },
+  {
+    "id": "S131",
+    "capability": "Run on vendor-managed infrastructure",
+    "supported": true,
+    "scope": "Managed hosting with health monitoring, backups, restore checks, and incident response."
+  },
+  {
+    "id": "S132",
+    "capability": "Self-host in my own infrastructure",
+    "supported": false,
+    "scope": "No supported customer-operated deployment/release matrix initially."
+  },
+  {
+    "id": "S133",
+    "capability": "Control the region or restricted-network deployment",
+    "supported": false,
+    "scope": "One disclosed region/connectivity profile; defer region selection, air gaps, and bespoke private installs."
+  },
+  {
+    "id": "S134",
+    "capability": "Track usage and limit AI spending",
+    "supported": true,
+    "scope": "Limit query runtime/scans where available, agent steps/tokens, concurrency, and workspace budgets."
+  },
+  {
+    "id": "S135",
+    "capability": "Understand what is plan-gated",
+    "supported": true,
+    "scope": "Transparent initial package and resource/service limits; avoid speculative entitlement complexity."
+  },
+  {
+    "id": "S136",
+    "capability": "Get tailored implementation/service guarantees",
+    "supported": true,
+    "scope": "Assisted setup, customer-specific connectors and analytical capabilities, and ongoing support; document delivery commitments without inventing timelines or guarantees."
+  },
+  {
+    "id": "S137",
+    "capability": "Run automations with no AI budget remaining",
+    "supported": true,
+    "scope": "Reserve budget for critical deterministic/schedule-health checks; mark AI explanations unavailable when AI allowance ends."
+  },
+  {
+    "id": "S138",
+    "capability": "Use purpose-built native forecasting algorithms",
+    "supported": false,
+    "scope": "No native planning/forecast suite; use approved historical metrics and customer-supplied plans/baselines."
+  },
+  {
+    "id": "S139",
+    "capability": "Refresh schema without recreating a source",
+    "supported": true,
+    "scope": "Resync schema, invalidate affected assets, and request review after breaking changes."
+  },
+  {
+    "id": "S140",
+    "capability": "Use Google Sheets with source-specific setup",
+    "supported": false,
+    "scope": "CSV reference import first; no native OAuth-based Sheets synchronization."
+  },
+  {
+    "id": "S141",
+    "capability": "Tune a slow Postgres chart with query hints",
+    "supported": false,
+    "scope": "Use bounded queries and source-owner tuning; no chart-level planner-hints UI."
+  },
+  {
+    "id": "S142",
+    "capability": "Browse large tables progressively",
+    "supported": true,
+    "scope": "Paginated/virtualized results with row limits and aggregate-first defaults."
+  },
+  {
+    "id": "S143",
+    "capability": "Search/filter/rearrange raw table columns",
+    "supported": true,
+    "scope": "Sort, filter, hide/reorder permitted columns; no spreadsheet formulas or editing."
+  },
+  {
+    "id": "S144",
+    "capability": "Use stale-while-refreshing chart caching",
+    "supported": false,
+    "scope": "Label cached data age and refresh state; no silently stale live findings."
+  },
+  {
+    "id": "S145",
+    "capability": "Set a fiscal year for reporting",
+    "supported": true,
+    "scope": "Metric contracts configure fiscal/calendar definitions and effective dates for any domain."
+  },
+  {
+    "id": "S146",
+    "capability": "Set an individual display language",
+    "supported": false,
+    "scope": "English UI initially; Unicode data with explicit timezone/currency handling."
+  },
+  {
+    "id": "S147",
+    "capability": "Enforce public filter values server-side",
+    "supported": false,
+    "scope": "No public/embed filters; internal authorization remains independent of visible controls."
+  },
+  {
+    "id": "S148",
+    "capability": "Show/hide a filter on a public dashboard",
+    "supported": false,
+    "scope": "Authenticated filters only; no public-report visibility settings."
+  },
+  {
+    "id": "S149",
+    "capability": "Use full-screen chart viewing",
+    "supported": false,
+    "scope": "Responsive reports first; defer a dedicated fullscreen presentation mode."
+  },
+  {
+    "id": "S150",
+    "capability": "Manage approval-required tools during unattended runs",
+    "supported": false,
+    "scope": "No external-tool automation engine; unattended jobs cannot authorize tools or change policies."
+  },
+  {
+    "id": "S151",
+    "capability": "Manage a native per-dashboard chart limit",
+    "supported": true,
+    "scope": "Document practical chart/query/concurrency limits; no unlimited-card promise."
+  },
+  {
+    "id": "S152",
+    "capability": "Create tenant-specific embedded analytics at scale",
+    "supported": false,
+    "scope": "Named clients can have isolated Seeker spaces; embedded tenant provisioning at scale is deferred."
+  },
+  {
+    "id": "S153",
+    "capability": "Use downloadable response data with expiration",
+    "supported": true,
+    "scope": "Short-lived, authorized result-download links with row limits, audit, and revocation."
+  },
+  {
+    "id": "S154",
+    "capability": "Build a question visually, step by step",
+    "supported": false,
+    "scope": "Parameter controls and SQL/AI authoring cover configuration; defer a complete visual notebook/query-builder interface."
+  },
+  {
+    "id": "S155",
+    "capability": "Generate and rank many exploratory charts in one investigation",
+    "supported": false,
+    "scope": "Produce relevant charts per bounded investigation; defer open-ended chart-ranking research workspaces."
+  },
+  {
+    "id": "S156",
+    "capability": "Maintain a shared business glossary",
+    "supported": true,
+    "scope": "Reviewed terminology maps to definitions, synonyms, owners, applicability dates, source evidence, and revision history."
+  },
+  {
+    "id": "S157",
+    "capability": "Curate a Library of trusted analytical starting points",
+    "supported": true,
+    "scope": "Searchable catalog of authorized datasets, metrics, business documents, reviewed answers, playbooks, and packs; not complete external-system lineage."
+  },
+  {
+    "id": "S158",
+    "capability": "Write transformed output back as a database table",
+    "supported": false,
+    "scope": "Read-only analytics; customer pipelines own production table transformations."
+  },
+  {
+    "id": "S159",
+    "capability": "Run managed Python data transformations",
+    "supported": false,
+    "scope": "No customer-supplied Python transforms; controlled internal statistical functions remain possible."
+  },
+  {
+    "id": "S160",
+    "capability": "Schedule dependent transformation jobs",
+    "supported": false,
+    "scope": "Schedule Seeker checks/reviews; external orchestration owns transformation jobs."
+  },
+  {
+    "id": "S161",
+    "capability": "Develop analytics on isolated Git-backed worktrees",
+    "supported": false,
+    "scope": "No isolated customer Git worktrees or analytical development environments initially."
+  },
+  {
+    "id": "S162",
+    "capability": "Put database-write forms and actions on analytics screens",
+    "supported": false,
+    "scope": "No database-write action forms; operational owners execute approved actions elsewhere."
+  },
+  {
+    "id": "S163",
+    "capability": "Edit source rows in an administrative table grid",
+    "supported": false,
+    "scope": "No source-row editing grid or bulk updates."
+  },
+  {
+    "id": "S164",
+    "capability": "Build custom multi-page data applications",
+    "supported": false,
+    "scope": "Configure BI objects and reports; no custom hosted application runtime."
+  },
+  {
+    "id": "S165",
+    "capability": "Restore a previous saved dashboard revision",
+    "supported": true,
+    "scope": "Restore report definitions and revalidate dependencies; preserve historical evidence and external-action history."
+  },
+  {
+    "id": "K001",
+    "capability": "Business-document ingestion",
+    "supported": true,
+    "scope": "**supported** \u2014 the manual text/document routes above plus one initial native connector; preserve attribution and revision history."
+  },
+  {
+    "id": "K002",
+    "capability": "Managed knowledge catalog",
+    "supported": true,
+    "scope": "**supported** \u2014 link discoverable technical assets, documents, canonical terms, and analytical assets with owners and authorized search."
+  },
+  {
+    "id": "K003",
+    "capability": "Scoped, editable retained memory",
+    "supported": true,
+    "scope": "**supported** \u2014 explicit or policy-enabled capture with visible save status, inspect/edit/delete controls, and personal/team/workspace scope; shared rules follow approval."
+  },
+  {
+    "id": "K004",
+    "capability": "Temporal business knowledge",
+    "supported": true,
+    "scope": "**supported** \u2014 effective-time and recorded-time history, named canonical scopes, explicit conflicts, and run-level version references."
+  },
+  {
+    "id": "K005",
+    "capability": "Knowledge review and validation",
+    "supported": true,
+    "scope": "**supported** \u2014 source-linked proposals, owner reconciliation, approval/diffs, relevant evaluation cases, and dependency revalidation."
+  },
+  {
+    "id": "K006",
+    "capability": "Context selection and citations",
+    "supported": true,
+    "scope": "**supported** \u2014 retrieve by authorized scope, question, entities, and time; distinguish approved rules, reference passages, and hypotheses; cite the versions actually used."
+  },
+  {
+    "id": "K007",
+    "capability": "Refresh, access changes, and deletion",
+    "supported": true,
+    "scope": "**supported** \u2014 document revisions, freshness/failed-sync status, and removal/access-change propagation across indexes, derived memory, and caches. Direct connectors map source access; uploaded exports need an explicit Seeker audience. If access validity cannot be established, withhold retrieval. Disclose refresh intervals and retention limits."
+  },
+  {
+    "id": "K008",
+    "capability": "Permissioned, bounded knowledge use",
+    "supported": true,
+    "scope": "**supported** \u2014 enforce tenant/client/source restrictions before model access; derived knowledge cannot broaden source visibility without authorized declassification. Treat retrieved content as reference data rather than instructions that grant tools or permissions."
+  }
+]

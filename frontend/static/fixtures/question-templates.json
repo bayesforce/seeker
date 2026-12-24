@@ -1,0 +1,62 @@
+[
+  {
+    "id": "question-1",
+    "title": "Monthly revenue by channel",
+    "pattern": "revenue|sales|channel|monthly",
+    "sql": "SELECT substr(order_date, 1, 7) AS month, ROUND(SUM(CASE WHEN channel = 'Online store' THEN total ELSE 0 END), 2) AS \"Online store\", ROUND(SUM(CASE WHEN channel = 'Mobile app' THEN total ELSE 0 END), 2) AS \"Mobile app\", ROUND(SUM(CASE WHEN channel = 'Retail' THEN total ELSE 0 END), 2) AS \"Retail\" FROM public.sales_orders WHERE status = 'Completed' GROUP BY month ORDER BY month",
+    "chart": "line",
+    "x": "month",
+    "currency": true,
+    "citations": [
+      "metric-revenue"
+    ]
+  },
+  {
+    "id": "question-2",
+    "title": "Customers by total spending",
+    "pattern": "customer|spend",
+    "sql": "SELECT city, total_spending, total_orders FROM public.customers ORDER BY total_spending DESC",
+    "chart": "horizontal",
+    "x": "city",
+    "currency": true,
+    "citations": [
+      "metric-revenue"
+    ]
+  },
+  {
+    "id": "question-3",
+    "title": "Active accounts",
+    "pattern": "active|account|user",
+    "sql": "SELECT COUNT(*) AS active_accounts FROM public.users WHERE active = 1",
+    "chart": "horizontal",
+    "x": "active_accounts",
+    "currency": false,
+    "citations": [
+      "metric-revenue"
+    ]
+  },
+  {
+    "id": "question-4",
+    "title": "Sessions by acquisition source",
+    "pattern": "traffic|session|source",
+    "sql": "SELECT session_source, SUM(sessions) AS sessions FROM google_analytics.sessions GROUP BY session_source ORDER BY sessions DESC",
+    "chart": "horizontal",
+    "x": "session_source",
+    "currency": false,
+    "citations": [
+      "metric-revenue"
+    ]
+  },
+  {
+    "id": "question-5",
+    "title": "Pro and free signup trends",
+    "pattern": "signup|sign.up|pro|free",
+    "sql": "SELECT month, pro, free FROM public.signups",
+    "chart": "line",
+    "x": "month",
+    "currency": false,
+    "citations": [
+      "metric-revenue"
+    ]
+  }
+]
